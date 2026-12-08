@@ -68,8 +68,6 @@ Esita GitHubi repositooriumi link. Lisa järgmised failid:
 
 Ole valmis oma andmebaasi, päringuid ja tehtud valikuid selgitama. Paaristöö puhul peavad seda oskama mõlemad õpilased.
 
-**Kokku: 20 punkti.**
-
 ## Dokumentatsioon
 
 - [MongoDB dokumentatsioon](https://www.mongodb.com/docs/manual/)
