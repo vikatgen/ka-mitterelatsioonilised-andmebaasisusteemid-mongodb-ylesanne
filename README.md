@@ -1,7 +1,15 @@
 # Praktiline ülesanne 01 – MongoDB
 
-**Töövorm:** paaristöö või iseseisev töö  
-**Aeg:** 90 minutit
+## Tehniline stack
+
+- **Docker** – MongoDB käivitamiseks konteineris.
+- **MongoDB** – dokumentandmebaas andmete salvestamiseks.
+- **MongoDB Shell (mongosh)** – päringute tegemiseks.
+- **MongoDB Compass (valikuline)** – andmebaasi graafiliseks haldamiseks.
+- **Git ja GitHub** – tehtud töö dokumenteerimiseks ja esitamiseks.
+
+Eraldi rakendust, API-t ega kasutajaliidest ei ole vaja luua.
+Kõik operatsioonid tehakse otse andmebaasis.
 
 Loo MongoDB-s e-poe toodete andmebaas. Kasuta varem Dockeris käivitatud MongoDB-d ja otsi vajalikud käsud iseseisvalt dokumentatsioonist.
 
